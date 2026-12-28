@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.BlazorWebAssembly">
+﻿<Project Sdk="Microsoft.NET.Sdk.BlazorWebAssembly">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -8,17 +8,26 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.12" />
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="10.0.12" PrivateAssets="all" />
-    <PackageReference Include="Syncfusion.Blazor.Buttons" Version="35.1.46" />
-    <PackageReference Include="Syncfusion.Blazor.Cards" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.Blazor.Inputs" Version="35.1.46" />
-    <PackageReference Include="Syncfusion.Blazor.Navigations" Version="35.1.46" />
-    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.12" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="11.0.1" PrivateAssets="all" />
+    <PackageReference Include="Syncfusion.Blazor.Buttons" Version="36.1.30" />
+    <PackageReference Include="Syncfusion.Blazor.Cards" Version="36.1.30" />
+    <PackageReference Include="Syncfusion.Blazor.Inputs" Version="36.1.30" />
+    <PackageReference Include="Syncfusion.Blazor.Navigations" Version="36.1.30" />
+    <PackageReference Include="Syncfusion.Blazor.Themes" Version="36.1.30" />
   </ItemGroup>
 
   <ItemGroup>
+    <Folder Include="Pages\JNMPremierConstruction\Admin\" />
+    <Folder Include="Pages\JNMPremierConstruction\Account\" />
+    <Folder Include="Pages\JNMPremierConstruction\Customer Portal\" />
     <Folder Include="wwwroot\videos\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\JNM.PremierConstruction.Core\JNM.PremierConstruction.Core.csproj" />
+    <ProjectReference Include="..\JNM.PremierConstruction.Data\JNM.PremierConstruction.Data.csproj" />
+    <ProjectReference Include="..\JNM.PremierConstruction.Services\JNM.PremierConstruction.Services.csproj" />
   </ItemGroup>
 
 </Project>

@@ -1,11 +1,18 @@
 ﻿@page "/"
-@using Syncfusion.Blazor.Buttons
-@inject NavigationManager Navigation
 
-<PageTitle>JNM Premier Construction | Hope Mills, NC</PageTitle>
+<PageTitle>JNM Premier Construction | Home Renovations &amp; Construction | Hope Mills, NC</PageTitle>
 
-<!-- HERO SECTION -->
-<section class="jnm-hero">
+<HeadContent>
+    <meta name="description"
+          content="JNM Premier Construction is a family-owned construction business in Hope Mills, NC, with over 20 years of experience in home renovations, framing, flooring, decks, docks, fencing, and window installation. Serving Cumberland County and surrounding communities." />
+</HeadContent>
+
+<!-- =====================================
+     HERO SECTION
+     ===================================== -->
+
+<section class="jnm-hero"
+         aria-labelledby="home-hero-heading">
 
     <div class="jnm-hero-content">
 
@@ -13,84 +20,118 @@
             FAMILY OWNED &amp; OPERATED
         </span>
 
-        <h1>
+        <h1 id="home-hero-heading">
             Built on Family Values.<br />
             Backed by Hard Work.
         </h1>
 
         <p>
-            At JNM Premier Construction, we take pride
-            in quality craftsmanship, honest service,
-            and treating every project with the care
-            and attention it deserves.
+            With over 20 years of hands-on construction
+            experience, JNM Premier Construction brings
+            quality craftsmanship, honest communication,
+            and personal attention to every project.
+        </p>
+
+        <p>
+            From home renovations to outdoor improvements,
+            we take pride in helping homeowners bring
+            their vision to life.
         </p>
 
         <div class="jnm-hero-actions">
 
-            <SfButton CssClass="jnm-btn-primary"
-                      OnClick="@(() => GoTo("/contact"))">
+            <a href="/contact"
+               class="jnm-btn-primary">
                 Request an Estimate
-            </SfButton>
+            </a>
 
-            <SfButton CssClass="jnm-btn-outline"
-                      OnClick="@(() => GoTo("/projects"))">
+            <a href="/projects"
+               class="jnm-btn-outline">
                 View Our Work
-            </SfButton>
+            </a>
 
         </div>
 
         <div class="jnm-hero-location">
+
             <i class="fas fa-map-marker-alt"
                aria-hidden="true"></i>
 
             Hope Mills, NC |
-            Cumberland County &amp; Surrounding Counties
+            Serving Cumberland County &amp;
+            Surrounding Communities
+
         </div>
 
     </div>
+
 </section>
 
-<!-- TRUST INDICATORS -->
-<section class="jnm-trust">
+<!-- =====================================
+     TRUST INDICATORS
+     ===================================== -->
+
+<section class="jnm-trust"
+         aria-label="Why choose JNM Premier Construction">
 
     <div class="jnm-trust-grid">
 
         <div class="jnm-trust-item">
-            <i class="fas fa-home" aria-hidden="true"></i>
+
+            <i class="fas fa-award"
+               aria-hidden="true"></i>
+
             <div>
-                <h3>Family Owned</h3>
+                <h2>20+ Years of Experience</h2>
+                <p>Hands-on construction expertise</p>
+            </div>
+
+        </div>
+
+        <div class="jnm-trust-item">
+
+            <i class="fas fa-home"
+               aria-hidden="true"></i>
+
+            <div>
+                <h2>Family Owned &amp; Operated</h2>
                 <p>Personal service and attention</p>
             </div>
+
         </div>
 
         <div class="jnm-trust-item">
-            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+
+            <i class="fas fa-shield-alt"
+               aria-hidden="true"></i>
+
             <div>
-                <h3>Insured</h3>
+                <h2>Insured</h2>
                 <p>North Carolina &amp; Florida</p>
             </div>
-        </div>
 
-        <div class="jnm-trust-item">
-            <i class="fas fa-hammer" aria-hidden="true"></i>
-            <div>
-                <h3>Quality Craftsmanship</h3>
-                <p>Built with care and pride</p>
-            </div>
         </div>
 
     </div>
+
 </section>
 
-<!-- ABOUT SECTION -->
-<section class="jnm-about-section">
+<!-- =====================================
+     ABOUT US PREVIEW
+     ===================================== -->
+
+<section class="jnm-about-section"
+         aria-labelledby="home-about-heading">
 
     <div class="jnm-about-grid">
 
         <div class="jnm-about-image">
-            <img src="/images/about-work.jpg"
-                 alt="JNM construction and renovation work"
-                 loading="lazy" />
+
+            <img src="/images/about-framing.jpg"
+                 alt="Exposed interior wall and ceiling framing during a residential renovation"
+                 loading="lazy"
+                 decoding="async" />
+
         </div>
 
         <div class="jnm-about-content">
@@ -99,7 +140,7 @@
                 GET TO KNOW US
             </span>
 
-            <h2>
+            <h2 id="home-about-heading">
                 Small Business.<br />
                 Strong Values.<br />
                 Quality Work.
@@ -112,129 +153,465 @@
             </p>
 
             <p>
-                With experience in whole-home rehabilitation,
-                residential renovations, decks, docks,
-                and fencing, we bring a hands-on approach
-                to every project.
+                With over 20 years of hands-on construction
+                experience, our background includes complete
+                home renovations, interior room
+                reconfigurations, framing, drywall,
+                flooring, window installation, decks,
+                docks, and fencing.
             </p>
 
             <p>
-                We believe in honest communication,
-                dependable service, and taking pride
-                in the work we do.
+                We believe quality work begins with honest
+                communication, attention to detail, and
+                treating every home with the same care
+                and respect we would give our own.
             </p>
 
-            <a href="/about" class="jnm-text-link">
-                Learn More About Us
+            <a href="/about"
+               class="jnm-text-link">
+
+                Learn More About Our Company
+
                 <i class="fas fa-arrow-right"
                    aria-hidden="true"></i>
+
             </a>
 
         </div>
 
     </div>
+
 </section>
 
-<!-- SERVICES SECTION -->
-<section class="jnm-services-section">
+<!-- =====================================
+     CONSTRUCTION SERVICES
+     ===================================== -->
+
+<section class="jnm-services-section"
+         aria-labelledby="home-services-heading">
 
     <div class="jnm-section-heading">
-        <span class="jnm-eyebrow">WHAT WE DO</span>
 
-        <h2>Our Services</h2>
+        <span class="jnm-eyebrow">
+            WHAT WE DO
+        </span>
+
+        <h2 id="home-services-heading">
+            Construction &amp; Renovation Services
+        </h2>
 
         <p>
-            From home renovations to outdoor improvements,
-            we're ready to help bring your next project
-            to life.
+            From transforming interior spaces to improving
+            outdoor living areas, our construction
+            experience covers a variety of residential
+            project needs.
         </p>
+
     </div>
 
-    <div class="jnm-service-grid">
+    <div class="jnm-service-grid jnm-home-service-grid">
 
-        @foreach (var service in Services)
+        @foreach (var service in ConstructionServices)
         {
             <article class="jnm-service-card">
 
                 <div class="jnm-service-image">
+
                     <img src="@service.Image"
-                         alt="@service.Name"
-                         loading="lazy" />
+                         alt="@service.ImageAlt"
+                         loading="lazy"
+                         decoding="async" />
+
                 </div>
 
                 <div class="jnm-service-content">
+
                     <h3>@service.Name</h3>
 
                     <p>@service.Description</p>
 
-                    <a href="/contact">
-                        Request an Estimate
+                    <a href="/services"
+                       aria-label="@($"Learn more about {service.Name}")">
+
+                        Learn More
+
                         <i class="fas fa-arrow-right"
                            aria-hidden="true"></i>
+
                     </a>
+
                 </div>
 
             </article>
         }
 
     </div>
+
+    <div class="jnm-section-actions">
+
+        <a href="/services"
+           class="jnm-btn-primary">
+
+            Explore All Services
+
+            <i class="fas fa-arrow-right"
+               aria-hidden="true"></i>
+
+        </a>
+
+    </div>
+
 </section>
 
-<!-- CONTACT CTA -->
-<section class="jnm-contact-cta">
+<!-- =====================================
+     FEATURED PROJECT
+     ===================================== -->
+
+<section class="jnm-home-projects"
+         aria-labelledby="home-projects-heading">
+
+    <div class="jnm-section-heading">
+
+        <span class="jnm-eyebrow">
+            REAL PROJECTS. REAL WORK.
+        </span>
+
+        <h2 id="home-projects-heading">
+            Craftsmanship in Action
+        </h2>
+
+        <p>
+            Take a closer look at our hands-on construction
+            experience through actual project photos
+            and renovation progress.
+        </p>
+
+    </div>
+
+    <div class="jnm-home-project-grid">
+
+        <!-- FRAMING PROJECT -->
+
+        <article class="jnm-home-project-card">
+
+            <img src="/images/about-framing.jpg"
+                 alt="Interior wall and ceiling framing during a residential remodeling project"
+                 loading="lazy"
+                 decoding="async" />
+
+            <div class="jnm-home-project-content">
+
+                <span class="jnm-project-category">
+                    RESIDENTIAL RENOVATION
+                </span>
+
+                <h3>Interior Framing</h3>
+
+                <p>
+                    Interior framing work as part of
+                    an ongoing residential renovation.
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- TILE PROJECT -->
+
+        <article class="jnm-home-project-card">
+
+            <img src="/images/project-tile.jpg"
+                 alt="Decorative patterned floor tile being installed with tile leveling clips"
+                 loading="lazy"
+                 decoding="async" />
+
+            <div class="jnm-home-project-content">
+
+                <span class="jnm-project-category">
+                    FLOORING &amp; TILE
+                </span>
+
+                <h3>Decorative Tile Installation</h3>
+
+                <p>
+                    A closer look at the detail involved
+                    in patterned tile flooring installation.
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- PROJECT VIDEO -->
+
+        <article class="jnm-home-project-card">
+
+            <div class="jnm-home-project-video">
+
+                <video controls
+                       playsinline
+                       preload="none"
+                       poster="/images/about-framing.jpg"
+                       aria-label="Residential renovation project progress video">
+
+                    <source src="/videos/renovation-progress-1.mp4"
+                            type="video/mp4" />
+
+                    Your browser does not support
+                    video playback.
+
+                </video>
+
+            </div>
+
+            <div class="jnm-home-project-content">
+
+                <span class="jnm-project-category">
+                    WORK IN PROGRESS
+                </span>
+
+                <h3>Behind the Build</h3>
+
+                <p>
+                    Take a look at the construction
+                    process during an ongoing project.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <div class="jnm-section-actions">
+
+        <a href="/projects"
+           class="jnm-btn-primary">
+
+            View Our Project Gallery
+
+            <i class="fas fa-arrow-right"
+               aria-hidden="true"></i>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     WHY CHOOSE JNM
+     ===================================== -->
+
+<section class="jnm-home-values"
+         aria-labelledby="home-values-heading">
+
+    <div class="jnm-section-heading">
+
+        <span class="jnm-eyebrow">
+            THE DIFFERENCE IS IN THE DETAILS
+        </span>
+
+        <h2 id="home-values-heading">
+            Why Choose JNM Premier Construction?
+        </h2>
+
+        <p>
+            We believe the relationships we build are
+            just as important as the projects we complete.
+        </p>
+
+    </div>
+
+    <div class="jnm-values-grid">
+
+        <article class="jnm-value-card">
+
+            <i class="fas fa-hammer"
+               aria-hidden="true"></i>
+
+            <h3>Experienced Craftsmanship</h3>
+
+            <p>
+                Over two decades of hands-on construction
+                experience across a variety of residential
+                renovation and improvement projects.
+            </p>
+
+        </article>
+
+        <article class="jnm-value-card">
+
+            <i class="fas fa-handshake"
+               aria-hidden="true"></i>
+
+            <h3>Honest Communication</h3>
+
+            <p>
+                We believe in clear expectations,
+                open communication, and treating
+                customers with respect.
+            </p>
+
+        </article>
+
+        <article class="jnm-value-card">
+
+            <i class="fas fa-home"
+               aria-hidden="true"></i>
+
+            <h3>Family-Owned Values</h3>
+
+            <p>
+                As a family-owned business, we take
+                personal pride in our work and care
+                about the homes and communities we serve.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     LOCAL SERVICE AREA
+     ===================================== -->
+
+<section class="jnm-home-service-area"
+         aria-labelledby="home-service-area-heading">
+
+    <div class="jnm-home-area-inner">
+
+        <i class="fas fa-map-marker-alt"
+           aria-hidden="true"></i>
+
+        <span class="jnm-eyebrow">
+            LOCAL ROOTS. STRONG VALUES.
+        </span>
+
+        <h2 id="home-service-area-heading">
+            Proudly Serving Our Local Community
+        </h2>
+
+        <p>
+            Based in Hope Mills, North Carolina,
+            JNM Premier Construction serves homeowners
+            throughout Cumberland County, including
+            the Fayetteville area and surrounding
+            communities.
+        </p>
+
+        <p>
+            Contact us to discuss your project,
+            location, and service availability.
+        </p>
+
+        <a href="/contact"
+           class="jnm-text-link">
+
+            Contact Our Team
+
+            <i class="fas fa-arrow-right"
+               aria-hidden="true"></i>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     CONTACT CALL TO ACTION
+     ===================================== -->
+
+<section class="jnm-contact-cta"
+         aria-labelledby="home-contact-heading">
 
     <span class="jnm-eyebrow">
         LET'S BUILD SOMETHING GREAT
     </span>
 
-    <h2>Have a Project in Mind?</h2>
+    <h2 id="home-contact-heading">
+        Have a Project in Mind?
+    </h2>
 
     <p>
-        We'd love to hear about your ideas.
-        Contact JNM Premier Construction
-        to discuss your project and request an estimate.
+        Whether you're planning a home renovation,
+        updating your flooring, or improving your
+        outdoor space, we'd love to hear your ideas.
     </p>
 
-    <SfButton CssClass="jnm-btn-primary"
-              OnClick="@(() => GoTo("/contact"))">
+    <p>
+        Contact JNM Premier Construction to discuss
+        your project and request an estimate.
+    </p>
+
+    <a href="/contact"
+       class="jnm-btn-primary">
+
         Let's Talk About Your Project
-    </SfButton>
+
+        <i class="fas fa-arrow-right"
+           aria-hidden="true"></i>
+
+    </a>
 
 </section>
 
 @code {
-    private void GoTo(string path)
-    {
-        Navigation.NavigateTo(path);
-    }
 
-    private readonly List<ConstructionService> Services =
+    private readonly List<ConstructionService>
+        ConstructionServices =
     [
         new(
-            "Home Renovations",
-            "Whole-home rehabilitation, remodeling, and improvements.",
-            "/images/service-renovations.jpg"
+            "Home Renovations & Remodeling",
+            "Complete home renovations, interior updates, and room reconfigurations.",
+            "/images/service-renovations.jpg",
+            "Residential home renovation project"
         ),
+
         new(
-            "Decks",
-            "Deck construction, repairs, and outdoor living improvements.",
-            "/images/service-decks.jpg"
+            "Framing & Drywall",
+            "Interior framing, drywall installation, and residential improvements.",
+            "/images/about-framing.jpg",
+            "Exposed wooden wall framing during construction"
         ),
+
         new(
-            "Docks",
-            "Dock construction and repair projects.",
-            "/images/service-docks.jpg"
+            "Flooring & Tile",
+            "Tile, laminate, and luxury vinyl plank flooring installation.",
+            "/images/project-tile.jpg",
+            "Patterned tile flooring installation in progress"
         ),
+
         new(
-            "Fencing",
-            "Fence installation, repairs, and property improvements.",
-            "/images/service-fencing.jpg"
+            "Decks & Docks",
+            "Construction and improvements for functional outdoor living spaces.",
+            "/images/service-decks.jpg",
+            "Residential outdoor deck construction"
+        ),
+
+        new(
+            "Fence Installation",
+            "Residential fencing to enhance privacy, functionality, and property appearance.",
+            "/images/service-fencing.jpg",
+            "Residential fence installation"
+        ),
+
+        new(
+            "Window Installation",
+            "Residential window installation and replacement experience.",
+            "/images/service-windows.jpg",
+            "Residential window installation"
         )
     ];
 
     private record ConstructionService(
         string Name,
         string Description,
-        string Image
+        string Image,
+        string ImageAlt
     );
 }

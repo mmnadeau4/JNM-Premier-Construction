@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="JNM Premier Construction/JNM Premier Construction.csproj" />
+  <Project Path="JNM.PremierConstruction.Core/JNM.PremierConstruction.Core.csproj" />
+  <Project Path="JNM.PremierConstruction.Data/JNM.PremierConstruction.Data.csproj" />
+  <Project Path="JNM.PremierConstruction.Services/JNM.PremierConstruction.Services.csproj" />
 </Solution>
